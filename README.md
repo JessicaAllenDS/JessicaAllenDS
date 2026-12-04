@@ -4,6 +4,8 @@ I'm currently pursuing my Master's in Data Science and building hands-on experie
 
 My professional background is in healthcare operations and provider reimbursement, where I've developed experience working with complex information, solving problems, and supporting business decisions. I'm excited to build on that experience and apply my data and technology skills to new challenges across different industries.
 
+Alongside my professional and academic pursuits, I own Soul Soil Farm, LLC, an urban farming business focused on hydroponics and specialty mushrooms. Building this business has given me another way to apply problem-solving, research, and data-driven thinking to real-world challenges.
+
 ## 🔎 Currently Learning
 
 - Python
